@@ -1,0 +1,71 @@
+/* Experience.css */
+.experience {
+  padding: 7rem 6rem;
+  background: var(--paper);
+}
+
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.exp-card {
+  padding: 2.2rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  position: relative;
+  transition: all 0.3s;
+}
+.exp-card:hover {
+  border-color: var(--gold);
+  background: var(--cream);
+}
+
+.exp-tag {
+  position: absolute;
+  top: -1px; left: 1.8rem;
+  font-size: 0.56rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  background: var(--gold);
+  color: var(--ink);
+  padding: 0.22rem 0.7rem;
+}
+
+.exp-card h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-top: 1.2rem;
+  margin-bottom: 0.3rem;
+}
+.exp-org {
+  font-size: 0.65rem;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+.exp-card ul { display: flex; flex-direction: column; gap: 0.6rem; }
+.exp-card li {
+  font-size: 0.71rem;
+  line-height: 1.8;
+  color: var(--muted);
+  padding-left: 1.2rem;
+  position: relative;
+}
+.exp-card li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+}
+
+@media (max-width: 1024px) {
+  .experience { padding: 5rem 3rem; }
+  .exp-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .experience { padding: 4rem 1.5rem; }
+  .exp-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,130 @@
+/* About.css */
+.about {
+  padding: 7rem 6rem;
+  background: var(--cream);
+  position: relative;
+  overflow: hidden;
+}
+.about::before {
+  content: 'ABOUT';
+  position: absolute;
+  top: -0.2em; right: -0.05em;
+  font-family: 'Syne', sans-serif;
+  font-size: 18vw;
+  font-weight: 800;
+  color: rgba(0,0,0,0.03);
+  pointer-events: none;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: start;
+}
+
+.about-text p {
+  font-size: 0.8rem;
+  line-height: 2;
+  color: var(--slate);
+  margin-bottom: 1.4rem;
+}
+.about-text p strong { color: var(--ink); font-weight: 500; }
+
+.edu-card {
+  background: var(--paper);
+  border-left: 3px solid var(--gold);
+  padding: 1.8rem 2.2rem;
+  margin-top: 2rem;
+  position: relative;
+}
+.edu-badge {
+  position: absolute;
+  top: 1.4rem; right: 1.8rem;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--gold);
+  background: var(--gold-light);
+  padding: 0.2rem 0.7rem;
+}
+.edu-card h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+.edu-school {
+  font-size: 0.68rem;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+.edu-period { font-size: 0.65rem; color: var(--muted); }
+
+.course-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+}
+.course-chip {
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid rgba(201,168,76,0.3);
+  color: var(--slate);
+  background: var(--paper);
+  transition: all 0.2s;
+  cursor: default;
+}
+.course-chip:hover {
+  background: var(--gold-light);
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+/* shared section labels */
+.section-label {
+  font-size: 0.62rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.section-label::after {
+  content: '';
+  flex: 1;
+  max-width: 60px;
+  height: 1px;
+  background: var(--gold-light);
+}
+.section-title {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.6rem;
+}
+.section-subtitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--muted);
+  margin-bottom: 3.5rem;
+}
+
+@media (max-width: 1024px) {
+  .about { padding: 5rem 3rem; }
+  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+}
+@media (max-width: 640px) {
+  .about { padding: 4rem 1.5rem; }
+  .course-grid { grid-template-columns: 1fr; }
+}
